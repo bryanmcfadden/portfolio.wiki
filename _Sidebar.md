@@ -1,6 +1,6 @@
 **Schedule**
 
-[Usability testing research schedule](https://github.com/bryanmcfadden/portfolio/wiki/Usability-testing-research-schedule)
+[Usability testing schedule](https://github.com/bryanmcfadden/portfolio/wiki/Usability-testing-research-schedule)
 
 **Feedback**
 
